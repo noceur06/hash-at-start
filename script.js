@@ -5,4 +5,4 @@ function generateHash(string) {
   return change;
 }
 
-console.log(generateHash("hi my name is yasar"));
+console.log(generateHash("hi my name is ezzbyte"));
